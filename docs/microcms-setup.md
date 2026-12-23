@@ -110,8 +110,8 @@ STREAMERS（`division = streamer`）
 | `heroDescription` | 補助コピー | テキストエリア | ○ | 初期値: 競技と配信、それぞれの舞台で個性を放つeスポーツチーム。 |
 | `aboutText` | ABOUT 本文 | テキストエリア | ○ | 空行で段落区切り |
 | `officialXUrl` | 公式 X URL | テキストフィールド | ○ | https://x.com/cataggression01 |
-| `contactEmail` | 問い合わせメール | テキストフィールド | 任意 | 設定すると CONTACT に mailto を表示 |
-| `contactUrl` | 問い合わせフォーム URL | テキストフィールド | 任意 | 外部フォーム（Google フォーム等）の URL |
+| `contactEmail` | 問い合わせメール | テキストフィールド | 任意 | 設定するとアドレスをサイト上に公開（mailto）。フォームの通知先とは別（`contact-form.md` 参照） |
+| `contactUrl` | 問い合わせフォーム URL | テキストフィールド | 任意 | 外部フォームを併用する場合のみ。サイト内フォームは設定不要 |
 | `defaultOgImage` | 既定 OGP 画像 | 画像 | 任意 | 1200×630 推奨 |
 
 ## 6. Webhook（更新反映）

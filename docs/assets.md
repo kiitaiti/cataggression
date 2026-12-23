@@ -28,22 +28,21 @@
 | まげ | `mage.png`（透過） | 1024×1024（2026-10-16 提供） |
 | もぐもぐちゃーはん | `mogumogu.png`（透過） | 1000×1000（2026-10-16 提供） |
 | ぺちこ | `pechiko.jpg` | 1280×1280（2026-10-16 提供） |
+| seta | `seta.jpg` | 400×400（2026-10-17 提供） |
 
-残り 5 名（VALORANT 選手 5 名）は引き続き X アイコン（400×400）。seta（2026-10-17 追加）は提供アイコン `seta.jpg`（400×400）を使用。
+残り 5 名（N4YUT4 / kosty / Meatoire / みそ / 鳥）は引き続き X アイコン（400×400）です。
 
 ## X アイコンの対応（依頼者指定）
 
 | メンバー | slug | ファイル |
 | --- | --- | --- |
 | N4YUT4 | `n4yut4` | `02-glasses-gun-black.jpg` |
-| ~~findingnimo~~ | `findingnimo` | `01-cat-photo.jpg`（2026-10-17 メンバーから削除、画像は未使用） |
 | kosty | `kosty` | `14-spider-comic.jpg` |
 | Meatoire | `meatoire` | `12-pink-hair-grin.jpg` |
 | みそ | `miso` | `15-miso.jpg`（2026-10-02 提供） |
 | 鳥 | `tori` | `16-tori.jpg`（2026-10-02 提供） |
 | よわい | `yowai` | `05-white-beanie-cat-plush.jpg` |
 | 花菱はち | `hanabishi-hachi` | `11-orange-hair-chibi.jpg` **※要照合** |
-| ましゅお55 | `mashuo55` | ~~`10-white-hair-black-cat-plush.jpg`~~ → 2026-10-16 に `mashuo55.png` へ差し替え |
 | 清楚系大人大美女ねむら。 | `nemura` | `09-blue-hair-chibi-hoodie.jpg` |
 | あすてぃ_ | `asty` | `07-lightblue-short-hair.jpg` |
 | 煌星ステラ | `kiraboshi-stella` | `06-glasses-wafuku-pink.jpg` **※要照合** |
@@ -59,7 +58,7 @@
 | 本番ドメイン | 未提供 | canonical / OGP 絶対 URL / sitemap は未出力（設定後に自動生成） |
 | メンバー画像の高解像度版 | 未提供（400×400） | Retina で甘く見える。800px 以上推奨 |
 | 既定 OGP 画像（1200×630） | 未提供 | X カードは `summary`（画像なし）。`site-settings.defaultOgImage` に登録で切り替え |
-| 問い合わせメール / フォーム URL | 未提供 | CONTACT は公式 X への導線のみ |
+| 問い合わせフォームの通知先 | Netlify 側の設定が必要 | 手順は [`contact-form.md`](contact-form.md) |
 | 実在スポンサー | 未提供 | PARTNERS はロゴ無し・募集案内のみ |
 | ニュース記事 | 未提供 | 0 件表示（架空記事は作成していません） |
 | メンバーの役割 / ランク / 実績 / 配信先 | 未提供 | 空欄。CMS から後入力可能 |

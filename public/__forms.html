@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Netlify Forms</title>
+  </head>
+  <body>
+    <!--
+      Netlify がデプロイ時にフォームを検出するためのファイル。削除しないこと。
+      項目名は src/components/sections/ContactForm.tsx と必ず一致させる。
+    -->
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="hidden" name="subject" value="【CAT AGGRESSION】サイトからのお問い合わせ" />
+      <input type="text" name="bot-field" />
+      <select name="topic">
+        <option value="スポンサー・協賛">スポンサー・協賛</option>
+        <option value="コラボレーション">コラボレーション</option>
+        <option value="取材・メディア">取材・メディア</option>
+        <option value="その他">その他</option>
+      </select>
+      <input type="text" name="name" />
+      <input type="text" name="organization" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>

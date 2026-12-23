@@ -29,17 +29,17 @@ async def main():
         ok('よわい is first streamer', first_card.strip()=='よわい', first_card)
         await tabs[1].click(); await page.wait_for_timeout(300)
         names = await page.eval_on_selector_all('#members [role=tabpanel]:not([hidden]) li h3', 'els=>els.map(e=>e.textContent.trim())')
-        ok('VALORANT tab shows 6 players in order', names==['N4YUT4','findingnimo','kosty','Meatoire','みそ','鳥'], str(names))
+        ok('VALORANT tab shows 7 players in order', names==['N4YUT4','kosty','Meatoire','みそ','鳥','ぺちこ','seta'], str(names))
         # keyboard
         await tabs[1].focus(); await page.keyboard.press('ArrowLeft'); await page.wait_for_timeout(200)
         ok('arrow key switches tab', (await tabs[0].get_attribute('aria-selected'))=='true')
         # link correctness
         await tabs[1].click(); await page.wait_for_timeout(200)
         hrefs = await page.eval_on_selector_all("#members [role=tabpanel]:not([hidden]) > ul > li", "els=>els.map(li=>[li.querySelector('h3').textContent.trim(), [...li.querySelectorAll('a[target=_blank]')].map(a=>a.href)])")
-        expected = {'N4YUT4':['https://x.com/IAS_nayuta_rrkn'],'findingnimo':['https://x.com/nimoinitiator'],'kosty':['https://x.com/kosty_vl'],'Meatoire':['https://x.com/BenjoMigaki'],'みそ':['https://x.com/NGCLault_omiso'],'鳥':['https://x.com/famima0725']}
+        expected = {'N4YUT4':['https://x.com/IAS_nayuta_rrkn'],'kosty':['https://x.com/kosty_vl'],'Meatoire':['https://x.com/BenjoMigaki'],'みそ':['https://x.com/NGCLault_omiso'],'鳥':['https://x.com/famima0725'],'ぺちこ':['https://x.com/pesiico'],'seta':['https://x.com/SK_VLRT']}
         ok('VALORANT X links match names', all(expected[n]==h for n,h in hrefs), str(hrefs))
         imgs = await page.eval_on_selector_all("#members [role=tabpanel]:not([hidden]) li img", "els=>els.map(e=>[e.closest('li').querySelector('h3').textContent.trim(), e.currentSrc||e.src, e.naturalWidth])")
-        ok('VALORANT member images load with correct mapping', len(imgs)==6 and all(w>0 for _,_,w in imgs) and any('02-glasses' in u for n,u,_ in imgs if n=='N4YUT4') and any('01-cat' in u for n,u,_ in imgs if n=='findingnimo'), str([(n,u.split('/')[-1].split('?')[0],w) for n,u,w in imgs]))
+        ok('VALORANT member images load with correct mapping', len(imgs)==7 and all(w>0 for _,_,w in imgs) and any('02-glasses' in u for n,u,_ in imgs if n=='N4YUT4'), str([(n,u.split('/')[-1].split('?')[0],w) for n,u,w in imgs]))
         # no nested links
         nested = await page.evaluate("document.querySelectorAll('a a').length")
         ok('no nested anchors', nested==0)
