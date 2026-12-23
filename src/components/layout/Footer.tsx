@@ -26,7 +26,12 @@ export function Footer({ settings }: { settings: SiteSettings | null }) {
             <p className={styles.teamName}>
               CAT <b>AGGRESSION</b>
             </p>
-            <p className={styles.tagline}>競技と配信、それぞれの舞台で個性を放つeスポーツチーム。</p>
+            <p className={styles.tagline}>
+              <span className="phrase">競技と配信、</span>
+              <span className="phrase">それぞれの舞台で</span>
+              <span className="phrase">個性を放つ</span>
+              <span className="phrase">eスポーツチーム。</span>
+            </p>
           </div>
 
           <nav aria-label="フッターナビゲーション" className={styles.col}>

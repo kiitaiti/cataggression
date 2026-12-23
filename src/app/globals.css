@@ -113,6 +113,12 @@ h4 {
 }
 p {
   margin: 0;
+  /* 対応ブラウザでは日本語を文節単位で改行 */
+  word-break: auto-phrase;
+}
+/* 途中で改行させない文節 */
+.phrase {
+  display: inline-block;
 }
 ul,
 ol {

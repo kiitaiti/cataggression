@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getSiteSettings } from "@/lib/cms/repositories";
 import { localSettings } from "@/lib/local-data/settings";
 import { Contact } from "@/components/sections/Contact";
+import { ContactForm } from "@/components/sections/ContactForm";
 import { PageHead } from "@/components/ui/PageHead";
 import { absoluteUrl, SITE_NAME } from "@/lib/site";
 
@@ -66,7 +67,20 @@ export default async function ContactPage() {
           </ul>
         </div>
       </section>
-      <Contact settings={settings} />
+      <section id="form" className="section section--tight" aria-labelledby="form-title" style={{ paddingTop: 0, paddingBottom: "clamp(56px, 8vw, 112px)" }}>
+        <div className="container">
+          <div className="sec-head" style={{ marginBottom: 32 }}>
+            <div>
+              <p className="sec-eyebrow">Contact Form</p>
+              <h2 id="form-title" style={{ marginTop: 10, fontSize: "clamp(24px, 3vw, 34px)" }}>
+                お問い合わせフォーム
+              </h2>
+            </div>
+          </div>
+          <ContactForm xUrl={settings.officialXUrl} />
+        </div>
+      </section>
+      <Contact settings={settings} showFormLink={false} />
     </>
   );
 }

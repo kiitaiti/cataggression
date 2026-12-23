@@ -45,7 +45,7 @@ export function Vision({ compact = false }: { compact?: boolean }) {
             <div className={styles.roadHead} data-reveal>
               <p className="sec-eyebrow">Roadmap</p>
               <h2 className={styles.roadTitle}>
-                VCJから、<em>その先</em>の舞台へ。
+                VCJを、<em>その先</em>への一歩に。
               </h2>
             </div>
             <ol className={styles.road}>
